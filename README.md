@@ -1,20 +1,97 @@
+\<!--   Dhruva P Gowda | GitHub Profile README -->
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/dpgowda10.bsky.social) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/d_p_gowda_10) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Dhruva P Gowda) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/ d_p_gowda-dev) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/dpgowda10) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/d_p_gowda10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruvapalaksha10@gmail.com) 
+\<div align="center">
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=dpgowda-dev&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=dpgowda-dev&theme=catppuccin_mocha&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=dpgowda-dev&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:102A43,100:00C2A8&height=180&section=header&text=DHruva%20P%20Gowda&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20ONE%20PROJECT%20AT%20A%20TIME&descAlignY=60&descSize=12](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:102A43,100:00C2A8\&height=180\&section=header\&text=DHruva%20P%20Gowda\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=BUILDING%20THE%20FUTURE%20ONE%20PROJECT%20AT%20A%20TIME\&descAlignY=60\&descSize=12)" width="100%"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=dpgowda-dev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+\</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+\<table width="100%">
+\<tr>
+\<td width="60%">
+
+# Dhruva P Gowda
+
+`STUDENT DEVELOPER` · `TECH ENTHUSIAST`
+
+**Learning. Building. Exploring.**
+
+Currently exploring Python development, cybersecurity and the world of technology.
+
+\<br>
+
+**NOW**     Building Python projects
+
+**HANDLE**   @dpgowda-dev
+
+**LOCATION**   India 🇮🇳
+
+\</td>
+\<td width="40%">
+
+**CURRENT FOCUS**
+
+`Python Development`
+
+**STATUS**
+
+`Learning & Building`
+
+**INTERESTS**
+
+`Cybersecurity`
+
+**NEXT GOAL**
+
+`Real-world Projects`
+
+\</td>
+\</tr>
+\</table>
 
 ---
-[![](https://komarev.com/ghpvc/?username=dpgowda-dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### ⌨️ CURRENTLY BUILDING
+
+| Project                  | Description            | Status   |
+| :----------------------- | :--------------------- | :------- |
+| 🌦️ WeatherVision        | Live Weather Dashboard | Building |
+| 🔐 Security Log Analyzer | Security log analysis  | Building |
+| 💻 Future Projects       | Exploring new ideas    | Upcoming |
+
+### 🧠 TECH STACK
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,html,css,git,github,vscode](https://skillicons.dev/icons?i=python,html,css,git,github,vscode)" />
+\</p>
+
+### 🌱 CURRENTLY LEARNING
+
+- Python Programming
+- Cybersecurity & Ethical Hacking Fundamentals
+- Git and GitHub
+- Streamlit & Plotly
+- Web Development
+
+### 🎯 INTERESTS
+
+`Cybersecurity` `Ethical Hacking` `Python` `Technology` `Open Source`
+
+### 📡 CONNECT
+
+\<a href="mailto\:dhruvapalaksha10\@gmail.com">
+\<img src="[https://img.shields.io/badge/EMAIL-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/dpgowda-dev](https://github.com/dpgowda-dev)">
+\<img src="[https://img.shields.io/badge/GITHUB-dpgowda--dev-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-dpgowda--dev-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+---
+
+\<div align="center">
+
+**"Code. Learn. Break Limits. Repeat."**
+
+\<sub>© 2026 Dhruva P Gowda · Built with curiosity.\</sub>
+
+\</div>
