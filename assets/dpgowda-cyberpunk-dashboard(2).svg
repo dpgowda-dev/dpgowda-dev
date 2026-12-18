@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Dhruva P Gowda — Cyberpunk Developer Dashboard</title>
+  <desc id="desc">A dark cyberpunk grid profile banner with cyan accents, developer identity, focus areas, projects and contact details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050912"/>
+      <stop offset=".55" stop-color="#091725"/>
+      <stop offset="1" stop-color="#03070d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00e5ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22c9ee" stroke-opacity=".10" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#35dfff" fill-opacity=".24"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="panelShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="blur"/>
+      <feOffset dy="3"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="700" rx="22" fill="url(#grid)"/>
+  <path d="M0 150H1200M0 535H1200" stroke="#00d9ff" stroke-opacity=".12"/>
+  <path d="M48 0V700M1152 0V700" stroke="#00d9ff" stroke-opacity=".10"/>
+
+  <!-- Header -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="58" y="58" fill="#65eaff" font-size="15" font-weight="700" letter-spacing="4">DPGOWDA.DEV</text>
+    <text x="1142" y="58" fill="#7c9aa8" font-size="12" text-anchor="end" letter-spacing="2">PERSONAL SYSTEM / 2026</text>
+    <rect x="58" y="78" width="1084" height="2" fill="url(#glow)"/>
+    <circle cx="58" cy="79" r="3" fill="#00e5ff" filter="url(#softGlow)"/>
+    <circle cx="1142" cy="79" r="3" fill="#00e5ff" filter="url(#softGlow)"/>
+
+    <!-- Identity -->
+    <text x="60" y="142" fill="#8aa5b3" font-size="13" letter-spacing="3">STUDENT DEVELOPER  /  TECH ENTHUSIAST</text>
+    <text x="54" y="237" fill="#f3fbff" font-size="78" font-weight="800" letter-spacing="-3">DHRUVA P</text>
+    <text x="54" y="319" fill="#f3fbff" font-size="78" font-weight="800" letter-spacing="-3">GOWDA<span fill="#00e5ff">_</span></text>
+    <text x="61" y="365" fill="#a9bdc8" font-size="18" letter-spacing="1">LEARNING TECHNOLOGY. BUILDING WHAT'S NEXT.</text>
+
+    <!-- Right status panel -->
+    <g filter="url(#panelShadow)">
+      <path d="M820 115H1138V385H820L800 365V135Z" fill="#07121c" stroke="#087d99" stroke-opacity=".8"/>
+      <path d="M820 115H930" stroke="#00e5ff" stroke-width="3" filter="url(#softGlow)"/>
+    </g>
+    <text x="846" y="157" fill="#00e5ff" font-size="12" letter-spacing="3">SYSTEM STATUS</text>
+    <circle cx="850" cy="195" r="5" fill="#7dffb2"/>
+    <text x="868" y="200" fill="#e7f6fb" font-size="17">LEARNING &amp; BUILDING</text>
+    <text x="846" y="245" fill="#7695a5" font-size="11" letter-spacing="2">CURRENT FOCUS</text>
+    <text x="846" y="273" fill="#ffffff" font-size="20" font-weight="700">Python Development</text>
+    <text x="846" y="311" fill="#7695a5" font-size="11" letter-spacing="2">INTERESTS</text>
+    <text x="846" y="339" fill="#d8edf5" font-size="16">Cybersecurity · Web</text>
+    <text x="846" y="363" fill="#d8edf5" font-size="16">Development · Technology</text>
+
+    <!-- Lower cards -->
+    <text x="60" y="430" fill="#00e5ff" font-size="12" letter-spacing="3">01 / PROJECTS IN PROGRESS</text>
+    <g filter="url(#panelShadow)">
+      <rect x="58" y="452" width="520" height="112" rx="8" fill="#08141f" stroke="#17617a"/>
+      <rect x="600" y="452" width="542" height="112" rx="8" fill="#08141f" stroke="#17617a"/>
+    </g>
+    <text x="84" y="488" fill="#7899a9" font-size="11" letter-spacing="2">01 — WEATHER / PYTHON</text>
+    <text x="84" y="526" fill="#f4fbff" font-size="25" font-weight="700">WeatherVision</text>
+    <text x="625" y="488" fill="#7899a9" font-size="11" letter-spacing="2">02 — SECURITY / PYTHON</text>
+    <text x="625" y="526" fill="#f4fbff" font-size="25" font-weight="700">Security Log Analyzer</text>
+
+    <!-- Skills strip -->
+    <text x="60" y="608" fill="#00e5ff" font-size="12" letter-spacing="3">02 / TOOLKIT</text>
+    <text x="60" y="641" fill="#d7eaf1" font-size="16">PYTHON</text>
+    <text x="190" y="641" fill="#d7eaf1" font-size="16">GIT &amp; GITHUB</text>
+    <text x="375" y="641" fill="#d7eaf1" font-size="16">STREAMLIT</text>
+    <text x="530" y="641" fill="#d7eaf1" font-size="16">PLOTLY</text>
+    <text x="660" y="641" fill="#d7eaf1" font-size="16">VS CODE</text>
+    <text x="1140" y="641" fill="#7c9aa8" font-size="12" text-anchor="end">GITHUB.COM/DPGOWDA-DEV</text>
+    <rect x="58" y="668" width="1084" height="1" fill="#0b8ba8" opacity=".65"/>
+  </g>
+</svg>
